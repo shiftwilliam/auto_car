@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1319" height="375" viewBox="0 0 1319 375">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:"Microsoft YaHei","SimHei",Arial,sans-serif;} .small{font-size:13px;} .head{font-size:14px;font-weight:700;} .title{font-size:22px;font-weight:700;}</style>
+<text x="28" y="38" class="title" fill="#1f2937">懂车帝平台不同车型用户评价主题分布</text>
+<text x="28" y="64" class="small" fill="#64748b">单位：命中该主题的帖子占该车型去重帖子比例；同一帖子可命中多个主题。</text>
+<text transform="translate(218.0,93) rotate(-35)" text-anchor="start" class="head" fill="#334155">智能驾驶/辅助驾驶</text>
+<text transform="translate(344.0,93) rotate(-35)" text-anchor="start" class="head" fill="#334155">智能座舱/车机互联</text>
+<text transform="translate(470.0,93) rotate(-35)" text-anchor="start" class="head" fill="#334155">续航补能/能耗</text>
+<text transform="translate(596.0,93) rotate(-35)" text-anchor="start" class="head" fill="#334155">价格权益/购买交易</text>
+<text transform="translate(722.0,93) rotate(-35)" text-anchor="start" class="head" fill="#334155">交付售后/销售服务</text>
+<text transform="translate(848.0,93) rotate(-35)" text-anchor="start" class="head" fill="#334155">驾驶性能/操控</text>
+<text transform="translate(974.0,93) rotate(-35)" text-anchor="start" class="head" fill="#334155">舒适空间/外观内饰</text>
+<text transform="translate(1100.0,93) rotate(-35)" text-anchor="start" class="head" fill="#334155">安全故障/质量风险</text>
+<text transform="translate(1226.0,93) rotate(-35)" text-anchor="start" class="head" fill="#334155">品牌口碑/情绪认同</text>
+<text x="26" y="130" class="head" fill="#334155">小米SU7</text>
+<rect x="155" y="105" width="123" height="37" rx="4" fill="#c2d0df"/>
+<text x="216.5" y="129" text-anchor="middle" class="small" fill="#1e293b">15.0%</text>
+<rect x="281" y="105" width="123" height="37" rx="4" fill="#a2b7ce"/>
+<text x="342.5" y="129" text-anchor="middle" class="small" fill="#1e293b">24.2%</text>
+<rect x="407" y="105" width="123" height="37" rx="4" fill="#4e77a1"/>
+<text x="468.5" y="129" text-anchor="middle" class="small" fill="#ffffff">48.3%</text>
+<rect x="533" y="105" width="123" height="37" rx="4" fill="#7c9bba"/>
+<text x="594.5" y="129" text-anchor="middle" class="small" fill="#ffffff">35.0%</text>
+<rect x="659" y="105" width="123" height="37" rx="4" fill="#88a3c0"/>
+<text x="720.5" y="129" text-anchor="middle" class="small" fill="#1e293b">31.7%</text>
+<rect x="785" y="105" width="123" height="37" rx="4" fill="#6589ad"/>
+<text x="846.5" y="129" text-anchor="middle" class="small" fill="#ffffff">41.7%</text>
+<rect x="911" y="105" width="123" height="37" rx="4" fill="#3a6896"/>
+<text x="972.5" y="129" text-anchor="middle" class="small" fill="#ffffff">54.2%</text>
+<rect x="1037" y="105" width="123" height="37" rx="4" fill="#b0c2d6"/>
+<text x="1098.5" y="129" text-anchor="middle" class="small" fill="#1e293b">20.0%</text>
+<rect x="1163" y="105" width="123" height="37" rx="4" fill="#6b8db0"/>
+<text x="1224.5" y="129" text-anchor="middle" class="small" fill="#ffffff">40.0%</text>
+<text x="26" y="170" class="head" fill="#334155">小鹏G7</text>
+<rect x="155" y="145" width="123" height="37" rx="4" fill="#6387ac"/>
+<text x="216.5" y="169" text-anchor="middle" class="small" fill="#ffffff">42.4%</text>
+<rect x="281" y="145" width="123" height="37" rx="4" fill="#98b0c9"/>
+<text x="342.5" y="169" text-anchor="middle" class="small" fill="#1e293b">27.1%</text>
+<rect x="407" y="145" width="123" height="37" rx="4" fill="#4e77a1"/>
+<text x="468.5" y="169" text-anchor="middle" class="small" fill="#ffffff">48.3%</text>
+<rect x="533" y="145" width="123" height="37" rx="4" fill="#6e90b2"/>
+<text x="594.5" y="169" text-anchor="middle" class="small" fill="#ffffff">39.0%</text>
+<rect x="659" y="145" width="123" height="37" rx="4" fill="#4b759f"/>
+<text x="720.5" y="169" text-anchor="middle" class="small" fill="#ffffff">49.2%</text>
+<rect x="785" y="145" width="123" height="37" rx="4" fill="#6085aa"/>
+<text x="846.5" y="169" text-anchor="middle" class="small" fill="#ffffff">43.2%</text>
+<rect x="911" y="145" width="123" height="37" rx="4" fill="#5a80a7"/>
+<text x="972.5" y="169" text-anchor="middle" class="small" fill="#ffffff">44.9%</text>
+<rect x="1037" y="145" width="123" height="37" rx="4" fill="#acbfd4"/>
+<text x="1098.5" y="169" text-anchor="middle" class="small" fill="#1e293b">21.2%</text>
+<rect x="1163" y="145" width="123" height="37" rx="4" fill="#a0b6cd"/>
+<text x="1224.5" y="169" text-anchor="middle" class="small" fill="#1e293b">24.6%</text>
+<text x="26" y="210" class="head" fill="#334155">比亚迪秦PLUS</text>
+<rect x="155" y="185" width="123" height="37" rx="4" fill="#e4eaf2"/>
+<text x="216.5" y="209" text-anchor="middle" class="small" fill="#1e293b">5.0%</text>
+<rect x="281" y="185" width="123" height="37" rx="4" fill="#90a9c4"/>
+<text x="342.5" y="209" text-anchor="middle" class="small" fill="#1e293b">29.4%</text>
+<rect x="407" y="185" width="123" height="37" rx="4" fill="#3e6b98"/>
+<text x="468.5" y="209" text-anchor="middle" class="small" fill="#ffffff">52.9%</text>
+<rect x="533" y="185" width="123" height="37" rx="4" fill="#557da5"/>
+<text x="594.5" y="209" text-anchor="middle" class="small" fill="#ffffff">46.2%</text>
+<rect x="659" y="185" width="123" height="37" rx="4" fill="#84a0be"/>
+<text x="720.5" y="209" text-anchor="middle" class="small" fill="#ffffff">32.8%</text>
+<rect x="785" y="185" width="123" height="37" rx="4" fill="#7b9ab9"/>
+<text x="846.5" y="209" text-anchor="middle" class="small" fill="#ffffff">35.3%</text>
+<rect x="911" y="185" width="123" height="37" rx="4" fill="#6488ad"/>
+<text x="972.5" y="209" text-anchor="middle" class="small" fill="#ffffff">42.0%</text>
+<rect x="1037" y="185" width="123" height="37" rx="4" fill="#becddd"/>
+<text x="1098.5" y="209" text-anchor="middle" class="small" fill="#1e293b">16.0%</text>
+<rect x="1163" y="185" width="123" height="37" rx="4" fill="#8ca7c3"/>
+<text x="1224.5" y="209" text-anchor="middle" class="small" fill="#1e293b">30.3%</text>
+<text x="26" y="250" class="head" fill="#334155">特斯拉Model Y</text>
+<rect x="155" y="225" width="123" height="37" rx="4" fill="#c1cfdf"/>
+<text x="216.5" y="249" text-anchor="middle" class="small" fill="#1e293b">15.1%</text>
+<rect x="281" y="225" width="123" height="37" rx="4" fill="#adc0d4"/>
+<text x="342.5" y="249" text-anchor="middle" class="small" fill="#1e293b">21.0%</text>
+<rect x="407" y="225" width="123" height="37" rx="4" fill="#2d5e8f"/>
+<text x="468.5" y="249" text-anchor="middle" class="small" fill="#ffffff">58.0%</text>
+<rect x="533" y="225" width="123" height="37" rx="4" fill="#8ca7c3"/>
+<text x="594.5" y="249" text-anchor="middle" class="small" fill="#1e293b">30.3%</text>
+<rect x="659" y="225" width="123" height="37" rx="4" fill="#aabed3"/>
+<text x="720.5" y="249" text-anchor="middle" class="small" fill="#1e293b">21.8%</text>
+<rect x="785" y="225" width="123" height="37" rx="4" fill="#7595b6"/>
+<text x="846.5" y="249" text-anchor="middle" class="small" fill="#ffffff">37.0%</text>
+<rect x="911" y="225" width="123" height="37" rx="4" fill="#356493"/>
+<text x="972.5" y="249" text-anchor="middle" class="small" fill="#ffffff">55.5%</text>
+<rect x="1037" y="225" width="123" height="37" rx="4" fill="#b5c6d9"/>
+<text x="1098.5" y="249" text-anchor="middle" class="small" fill="#1e293b">18.5%</text>
+<rect x="1163" y="225" width="123" height="37" rx="4" fill="#92acc6"/>
+<text x="1224.5" y="249" text-anchor="middle" class="small" fill="#1e293b">28.6%</text>
+<text x="26" y="290" class="head" fill="#334155">问界M5</text>
+<rect x="155" y="265" width="123" height="37" rx="4" fill="#819ebc"/>
+<text x="216.5" y="289" text-anchor="middle" class="small" fill="#ffffff">33.6%</text>
+<rect x="281" y="265" width="123" height="37" rx="4" fill="#b1c3d6"/>
+<text x="342.5" y="289" text-anchor="middle" class="small" fill="#1e293b">19.8%</text>
+<rect x="407" y="265" width="123" height="37" rx="4" fill="#5a81a7"/>
+<text x="468.5" y="289" text-anchor="middle" class="small" fill="#ffffff">44.8%</text>
+<rect x="533" y="265" width="123" height="37" rx="4" fill="#93acc6"/>
+<text x="594.5" y="289" text-anchor="middle" class="small" fill="#1e293b">28.4%</text>
+<rect x="659" y="265" width="123" height="37" rx="4" fill="#b4c5d8"/>
+<text x="720.5" y="289" text-anchor="middle" class="small" fill="#1e293b">19.0%</text>
+<rect x="785" y="265" width="123" height="37" rx="4" fill="#7897b7"/>
+<text x="846.5" y="289" text-anchor="middle" class="small" fill="#ffffff">36.2%</text>
+<rect x="911" y="265" width="123" height="37" rx="4" fill="#8aa5c1"/>
+<text x="972.5" y="289" text-anchor="middle" class="small" fill="#1e293b">31.0%</text>
+<rect x="1037" y="265" width="123" height="37" rx="4" fill="#abbed3"/>
+<text x="1098.5" y="289" text-anchor="middle" class="small" fill="#1e293b">21.6%</text>
+<rect x="1163" y="265" width="123" height="37" rx="4" fill="#9fb5cd"/>
+<text x="1224.5" y="289" text-anchor="middle" class="small" fill="#1e293b">25.0%</text>
+</svg>

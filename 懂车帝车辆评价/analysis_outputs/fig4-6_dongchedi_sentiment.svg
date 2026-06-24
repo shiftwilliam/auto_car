@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="430" viewBox="0 0 930 430">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:"Microsoft YaHei","SimHei",Arial,sans-serif;} .small{font-size:13px;} .label{font-size:15px;font-weight:700;} .title{font-size:22px;font-weight:700;}</style>
+<text x="28" y="38" class="title" fill="#1f2937">懂车帝平台用户评价情绪倾向</text>
+<text x="28" y="62" class="small" fill="#64748b">基于正负向关键词的粗粒度文本识别，主要用于观察口碑方向，不替代人工语义判断。</text>
+<rect x="640" y="28" width="14" height="14" fill="#2f7d59"/>
+<text x="660" y="40" class="small" fill="#334155">正向</text>
+<rect x="716" y="28" width="14" height="14" fill="#aab3c2"/>
+<text x="736" y="40" class="small" fill="#334155">中性</text>
+<rect x="792" y="28" width="14" height="14" fill="#b85c5c"/>
+<text x="812" y="40" class="small" fill="#334155">负向</text>
+<text x="28" y="105" class="label" fill="#334155">小米SU7</text>
+<rect x="170.0" y="82" width="355.0" height="34" fill="#2f7d59"/>
+<text x="347.5" y="104" text-anchor="middle" class="small" fill="#ffffff">59.2%</text>
+<rect x="525.0" y="82" width="155.0" height="34" fill="#aab3c2"/>
+<text x="602.5" y="104" text-anchor="middle" class="small" fill="#ffffff">25.8%</text>
+<rect x="680.0" y="82" width="90.0" height="34" fill="#b85c5c"/>
+<text x="725.0" y="104" text-anchor="middle" class="small" fill="#ffffff">15.0%</text>
+<rect x="170" y="82" width="600" height="34" fill="none" stroke="#ffffff"/>
+<text x="28" y="163" class="label" fill="#334155">小鹏G7</text>
+<rect x="170.0" y="140" width="259.3" height="34" fill="#2f7d59"/>
+<text x="299.7" y="162" text-anchor="middle" class="small" fill="#ffffff">43.2%</text>
+<rect x="429.3" y="140" width="249.2" height="34" fill="#aab3c2"/>
+<text x="553.9" y="162" text-anchor="middle" class="small" fill="#ffffff">41.5%</text>
+<rect x="678.5" y="140" width="91.5" height="34" fill="#b85c5c"/>
+<text x="724.2" y="162" text-anchor="middle" class="small" fill="#ffffff">15.3%</text>
+<rect x="170" y="140" width="600" height="34" fill="none" stroke="#ffffff"/>
+<text x="28" y="221" class="label" fill="#334155">比亚迪秦PLUS</text>
+<rect x="170.0" y="198" width="146.2" height="34" fill="#2f7d59"/>
+<text x="243.1" y="220" text-anchor="middle" class="small" fill="#ffffff">24.4%</text>
+<rect x="316.2" y="198" width="242.0" height="34" fill="#aab3c2"/>
+<text x="437.2" y="220" text-anchor="middle" class="small" fill="#ffffff">40.3%</text>
+<rect x="558.2" y="198" width="211.8" height="34" fill="#b85c5c"/>
+<text x="664.1" y="220" text-anchor="middle" class="small" fill="#ffffff">35.3%</text>
+<rect x="170" y="198" width="600" height="34" fill="none" stroke="#ffffff"/>
+<text x="28" y="279" class="label" fill="#334155">特斯拉Model Y</text>
+<rect x="170.0" y="256" width="201.7" height="34" fill="#2f7d59"/>
+<text x="270.8" y="278" text-anchor="middle" class="small" fill="#ffffff">33.6%</text>
+<rect x="371.7" y="256" width="242.0" height="34" fill="#aab3c2"/>
+<text x="492.7" y="278" text-anchor="middle" class="small" fill="#ffffff">40.3%</text>
+<rect x="613.7" y="256" width="156.3" height="34" fill="#b85c5c"/>
+<text x="691.8" y="278" text-anchor="middle" class="small" fill="#ffffff">26.1%</text>
+<rect x="170" y="256" width="600" height="34" fill="none" stroke="#ffffff"/>
+<text x="28" y="337" class="label" fill="#334155">问界M5</text>
+<rect x="170.0" y="314" width="160.3" height="34" fill="#2f7d59"/>
+<text x="250.2" y="336" text-anchor="middle" class="small" fill="#ffffff">26.7%</text>
+<rect x="330.3" y="314" width="315.5" height="34" fill="#aab3c2"/>
+<text x="488.1" y="336" text-anchor="middle" class="small" fill="#ffffff">52.6%</text>
+<rect x="645.9" y="314" width="124.1" height="34" fill="#b85c5c"/>
+<text x="707.9" y="336" text-anchor="middle" class="small" fill="#ffffff">20.7%</text>
+<rect x="170" y="314" width="600" height="34" fill="none" stroke="#ffffff"/>
+</svg>

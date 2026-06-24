@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:"Microsoft YaHei","SimHei",Arial,sans-serif;font-weight:700;}</style>
+<text x="30" y="42" font-size="24" fill="#1f2937">特斯拉Model Y 懂车帝评价关键词云</text>
+<text x="30" y="68" font-size="13" fill="#64748b" font-weight="400">根据帖子标题与正文中的高频主题词生成，字号代表出现次数。</text>
+<text x="480.9" y="299.8" text-anchor="middle" font-size="48.0" fill="#1f4e79" transform="rotate(-8 480.9 299.8)">公里</text>
+<text x="391.5" y="338.4" text-anchor="middle" font-size="45.0" fill="#2f7d59" transform="rotate(0 391.5 338.4)">续航</text>
+<text x="364.7" y="274.3" text-anchor="middle" font-size="44.6" fill="#8a5a2b" transform="rotate(0 364.7 274.3)">充电</text>
+<text x="467.5" y="237.4" text-anchor="middle" font-size="40.6" fill="#9a4f66" transform="rotate(0 467.5 237.4)">高速</text>
+<text x="483.8" y="362.7" text-anchor="middle" font-size="39.3" fill="#555f6f" transform="rotate(0 483.8 362.7)">驾驶</text>
+<text x="569.6" y="251.8" text-anchor="middle" font-size="31.2" fill="#b45f06" transform="rotate(0 569.6 251.8)">能耗</text>
+<text x="588.7" y="309.1" text-anchor="middle" font-size="29.5" fill="#1f4e79" transform="rotate(0 588.7 309.1)">通勤</text>
+<text x="583.4" y="361.7" text-anchor="middle" font-size="27.8" fill="#2f7d59" transform="rotate(-8 583.4 361.7)">家充</text>
+<text x="390.0" y="388.7" text-anchor="middle" font-size="27.8" fill="#8a5a2b" transform="rotate(0 390.0 388.7)">空间</text>
+<text x="320.8" y="348.4" text-anchor="middle" font-size="27.2" fill="#9a4f66" transform="rotate(0 320.8 348.4)">车机</text>
+<text x="278.1" y="289.0" text-anchor="middle" font-size="26.6" fill="#555f6f" transform="rotate(0 278.1 289.0)">提车</text>
+<text x="403.4" y="217.3" text-anchor="middle" font-size="25.9" fill="#b45f06" transform="rotate(0 403.4 217.3)">电池</text>
+<text x="350.4" y="205.1" text-anchor="middle" font-size="24.0" fill="#1f4e79" transform="rotate(0 350.4 205.1)">内饰</text>
+<text x="477.6" y="404.6" text-anchor="middle" font-size="24.0" fill="#2f7d59" transform="rotate(0 477.6 404.6)">长途</text>
+<text x="317.8" y="382.3" text-anchor="middle" font-size="23.3" fill="#8a5a2b" transform="rotate(-8 317.8 382.3)">辅助驾驶</text>
+<text x="541.9" y="205.7" text-anchor="middle" font-size="21.9" fill="#9a4f66" transform="rotate(0 541.9 205.7)">配置</text>
+<text x="461.4" y="193.0" text-anchor="middle" font-size="21.1" fill="#555f6f" transform="rotate(0 461.4 193.0)">价格</text>
+<text x="642.7" y="273.5" text-anchor="middle" font-size="20.3" fill="#b45f06" transform="rotate(0 642.7 273.5)">充电桩</text>
+<text x="651.4" y="307.9" text-anchor="middle" font-size="20.3" fill="#1f4e79" transform="rotate(0 651.4 307.9)">安全</text>
+<text x="625.7" y="247.9" text-anchor="middle" font-size="20.3" fill="#2f7d59" transform="rotate(0 625.7 247.9)">颜值</text>
+<text x="585.3" y="394.8" text-anchor="middle" font-size="19.5" fill="#8a5a2b" transform="rotate(0 585.3 394.8)">后排</text>
+<text x="650.3" y="353.0" text-anchor="middle" font-size="18.7" fill="#9a4f66" transform="rotate(-8 650.3 353.0)">保险</text>
+<text x="486.5" y="431.5" text-anchor="middle" font-size="18.7" fill="#555f6f" transform="rotate(0 486.5 431.5)">刹车</text>
+<text x="436.7" y="443.1" text-anchor="middle" font-size="18.7" fill="#b45f06" transform="rotate(0 436.7 443.1)">导航</text>
+<text x="252.3" y="367.4" text-anchor="middle" font-size="18.7" fill="#1f4e79" transform="rotate(0 252.3 367.4)">系统</text>
+<text x="217.2" y="325.4" text-anchor="middle" font-size="17.0" fill="#2f7d59" transform="rotate(0 217.2 325.4)">优惠</text>
+<text x="236.7" y="230.9" text-anchor="middle" font-size="17.0" fill="#8a5a2b" transform="rotate(0 236.7 230.9)">屏幕</text>
+<text x="330.7" y="156.8" text-anchor="middle" font-size="16.0" fill="#9a4f66" transform="rotate(0 330.7 156.8)">停车</text>
+<text x="482.9" y="134.8" text-anchor="middle" font-size="16.0" fill="#555f6f" transform="rotate(-8 482.9 134.8)">喜欢</text>
+<text x="637.1" y="169.3" text-anchor="middle" font-size="16.0" fill="#b45f06" transform="rotate(0 637.1 169.3)">重启</text>
+<text x="730.5" y="257.1" text-anchor="middle" font-size="16.0" fill="#1f4e79" transform="rotate(0 730.5 257.1)">预算</text>
+<text x="724.0" y="371.2" text-anchor="middle" font-size="15.0" fill="#2f7d59" transform="rotate(0 724.0 371.2)">动力</text>
+<text x="629.6" y="452.5" text-anchor="middle" font-size="15.0" fill="#8a5a2b" transform="rotate(0 629.6 452.5)">底盘</text>
+<text x="453.1" y="491.4" text-anchor="middle" font-size="15.0" fill="#9a4f66" transform="rotate(0 453.1 491.4)">座椅</text>
+<text x="257.5" y="456.2" text-anchor="middle" font-size="15.0" fill="#555f6f" transform="rotate(0 257.5 456.2)">服务</text>
+<text x="138.2" y="366.6" text-anchor="middle" font-size="14.0" fill="#b45f06" transform="rotate(-8 138.2 366.6)">后悔</text>
+<text x="136.1" y="234.5" text-anchor="middle" font-size="14.0" fill="#1f4e79" transform="rotate(0 136.1 234.5)">城市</text>
+<text x="258.8" y="121.2" text-anchor="middle" font-size="14.0" fill="#2f7d59" transform="rotate(0 258.8 121.2)">异响</text>
+<text x="698.9" y="140.7" text-anchor="middle" font-size="14.0" fill="#8a5a2b" transform="rotate(0 698.9 140.7)">落地</text>
+<text x="679.0" y="110.8" text-anchor="middle" font-size="14.0" fill="#9a4f66" transform="rotate(0 679.0 110.8)">销售</text>
+</svg>
